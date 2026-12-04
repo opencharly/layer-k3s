@@ -135,7 +135,7 @@ k3s binary, and starts a control plane.
 - `test/k3s-runtime-handler-guard-test.sh` — its branch regression test
   (`bash test/k3s-runtime-handler-guard-test.sh`).
 - `.agents/skills/k3s/SKILL.md` — the owning skill body.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
